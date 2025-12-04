@@ -10,7 +10,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/your-repo/java-jenkins-project.git'
+                    url: 'https://github.com/jSiddharthCdac/java-jenkins-project.git'
                 // Update the URL to your actual repository
             }
         }
